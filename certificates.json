@@ -1,0 +1,34 @@
+[
+  {
+    "slot": 1,
+    "title": "HP LIFE Certificate 01",
+    "issuer": "HP LIFE",
+    "verification_url": "https://www.life-global.org/certificate/d2c04a10-cdfb-4340-9662-0086768022bb",
+    "preview_image": "certificate-preview-01.svg",
+    "original_image": "pending upload"
+  },
+  {
+    "slot": 2,
+    "title": "HP LIFE Certificate 02",
+    "issuer": "HP LIFE",
+    "verification_url": "https://www.life-global.org/certificate/3187a089-bc3e-419e-b4ad-c18f21898d09",
+    "preview_image": "certificate-preview-02.svg",
+    "original_image": "pending upload"
+  },
+  {
+    "slot": 3,
+    "title": "HP LIFE Certificate 03",
+    "issuer": "HP LIFE",
+    "verification_url": "https://www.life-global.org/certificate/1d5ccbc4-2a38-4b5f-9a0f-cb2cdc179fd3",
+    "preview_image": "certificate-preview-03.svg",
+    "original_image": "pending upload"
+  },
+  {
+    "slot": 4,
+    "title": "HP LIFE Certificate 04",
+    "issuer": "HP LIFE",
+    "verification_url": "https://www.life-global.org/certificate/64c450b8-56ee-4c55-a81e-b60cb23c4289",
+    "preview_image": "certificate-preview-04.svg",
+    "original_image": "pending upload"
+  }
+]
